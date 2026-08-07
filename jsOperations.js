@@ -224,3 +224,33 @@ console.log(weight); // 94
 
 // ///////////////===================== Logical operatores =====================//////////////// //
 
+// The logical operators are important in JavaScript 
+// because they allow you to compare variables and do something based on the result of that comparison.
+
+// ! (Logical NOT)
+// || (Logical OR)
+// && (Logical AND)
+
+// JavaScript uses an exclamation point ! to represent
+//  the logical NOT operator. The ! operator can be applied to a single value of any type, not just a Boolean value.
+
+// let eligible = false,
+//     required = true;
+
+// console.log(!eligible);
+// console.log(!required);
+
+
+//  The Logical AND operator (&&)
+
+// JavaScript uses the double ampersand (&&) to represent the logical AND operator. The following expression uses the && operator:
+
+
+
+// 3) The Logical OR operator (||)
+// JavaScript uses the double-pipe || to represent the logical OR operator. You can apply the || operator to two values of any type:
+
+
+
+/// =============== Control Flow ============/////////
+
